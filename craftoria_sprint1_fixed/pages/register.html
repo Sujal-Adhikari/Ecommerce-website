@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Register | Craftoria</title>
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/auth.css" />
+  <link rel="stylesheet" href="../assets/css/register-extra.css" />
+</head>
+<body>
+  <!-- header/footer same as other pages -->
+ 
+  <header class="site-header">
+    <a class="logo" href="./index.html"><img src="../assets/img/logo.png" alt="Craftoria"></a>
+    <nav class="main-nav">
+      <a href="./index.html">Home</a>
+      <a href="./about.html">About</a>
+      <a href="#">Shop Handmade</a>
+      <a href="#">For Makers</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact</a>
+    </nav>
+    <div class="nav-actions"><a href="./login.html">👤</a><a href="#">♡</a><a href="#">🛒</a></div>
+  </header>
+
+  <main>
+    <section class="auth-card">
+      <h2>Create Account</h2>
+
+      <form id="registerForm" novalidate>
+        <!-- role -->
+        <fieldset class="form-row">
+          <legend>Register as</legend>
+          <label><input id="role-customer" type="radio" name="role" value="customer" checked> Customer</label>
+          <label><input id="role-vendor" type="radio" name="role" value="vendor"> Vendor</label>
+        </fieldset>
+
+        <!-- CUSTOMER -->
+        <div id="customerFields" class="customer-fields">
+          <div class="grid-2">
+            <div class="form-row">
+              <label>First Name *</label>
+              <input class="input" name="firstName" required>
+            </div>
+            <div class="form-row">
+              <label>Last Name *</label>
+              <input class="input" name="lastName" required>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="form-row">
+              <label>Date of Birth *</label>
+              <input class="input" name="dob" type="date" required>
+            </div>
+            <div class="form-row">
+              <label>Address *</label>
+              <input class="input" name="address" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label>Email *</label>
+            <input class="input" name="email" type="email" required>
+          </div>
+
+          <div class="grid-2">
+            <div class="form-row">
+              <label>Password *</label>
+              <input class="input" id="custPassword" name="password" type="password" minlength="6" required>
+            </div>
+            <div class="form-row">
+              <label>Confirm Password *</label>
+              <input class="input" id="custPassword2" name="password2" type="password" minlength="6" required>
+            </div>
+          </div>
+        </div>
+
+        <!-- VENDOR (simple application) -->
+        <div id="vendorFields" class="vendor-fields" hidden>
+          <div class="grid-2">
+            <div class="form-row">
+              <label>Vendor First Name *</label>
+              <input class="input" name="v_firstName">
+            </div>
+            <div class="form-row">
+              <label>Vendor Last Name *</label>
+              <input class="input" name="v_lastName">
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="form-row">
+              <label>Business Name *</label>
+              <input class="input" name="businessName">
+            </div>
+            <div class="form-row">
+              <label>Phone *</label>
+              <input class="input" name="phone" type="tel" placeholder="(000) 000-0000">
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="form-row">
+              <label>Email *</label>
+              <input class="input" name="v_email" type="email">
+            </div>
+            <div class="form-row">
+              <label>Website (optional)</label>
+              <input class="input" name="website" type="url" placeholder="https://">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label>Address *</label>
+            <input class="input" name="v_address" placeholder="Street, City, State, Postcode">
+          </div>
+
+          <div class="form-row">
+            <label>Business Description (what do you make/sell?) *</label>
+            <textarea class="input textarea" name="description" rows="4" placeholder="Be descriptive about your handmade products"></textarea>
+          </div>
+
+          <div class="grid-2">
+            <div class="form-row">
+              <label>Primary Category *</label>
+              <select class="input" name="category">
+                <option value="">Select…</option>
+                <option>Accessories</option><option>Art & Prints</option>
+                <option>Body & Beauty</option><option>Fashion</option>
+                <option>Home</option><option>Jewellery</option>
+                <option>Kids</option><option>Occasion</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label>Typical Price Range *</label>
+              <select class="input" name="priceRange">
+                <option value="">Select…</option>
+                <option>$1–$25</option><option>$25–$50</option>
+                <option>$50–$100</option><option>$100+</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="form-row">
+              <label>Order Fulfilment *</label>
+              <select class="input" name="fulfilment">
+                <option value="">Select…</option>
+                <option>Pickup</option><option>Shipping</option><option>Both</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label>Lead Time *</label>
+              <select class="input" name="leadTime">
+                <option value="">Select…</option>
+                <option>Ready stock</option>
+                <option>Made-to-order 3–5 days</option>
+                <option>Made-to-order 1–2 weeks</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label>Upload Product Photos (up to 5 images) *</label>
+            <input class="input" id="productPhotos" name="photos" type="file" accept="image/*" multiple>
+            <div id="photoPreview" class="photo-preview"></div>
+          </div>
+
+          <div class="grid-2">
+            <div class="form-row">
+              <label>Create Password *</label>
+              <input class="input" id="vendPassword" name="v_password" type="password" minlength="6">
+            </div>
+            <div class="form-row">
+              <label>Confirm Password *</label>
+              <input class="input" id="vendPassword2" name="v_password2" type="password" minlength="6">
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label><input type="checkbox" required> I agree to the Terms & Privacy</label>
+        </div>
+
+        <div class="actions">
+          <button class="btn btn--fill" type="submit">Submit</button>
+          <a class="link" href="./login.html">Already have an account? Sign in</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+  <div class="f-col f-brand">
+    <img src="../assets/img/logo.png" alt="Artisan Avenue">
+  </div>
+
+  <div class="f-col">
+    <h4>Buy Handmade</h4>
+    <ul>
+      <li><a href="#">Accessories</a></li>
+      <li><a href="#">Art & Prints</a></li>
+      <li><a href="#">Body & Beauty</a></li>
+      <li><a href="#">Fashion</a></li>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Jewellery</a></li>
+      <li><a href="#">Kids</a></li>
+      <li><a href="#">Occasion</a></li>
+    </ul>
+  </div>
+
+  <div class="f-col">
+    <h4>For the Makers</h4>
+    <ul>
+      <li><a href="#">Sell Online With Us</a></li>
+      <li><a href="#">Workshop Space</a></li>
+      <li><a href="#">Rent Shop Space</a></li>
+      <li><a href="#">Studio Hire</a></li>
+      <li><a href="#">Creative Spaces</a></li>
+      <li><a href="#">Pop-Up Space</a></li>
+    </ul>
+  </div>
+
+  <div class="f-col">
+    <h4>More Information</h4>
+    <ul>
+      <li><a href="./about.html">About Us</a></li>
+      <li><a href="./login.html">My account</a></li>
+      <li><a href="#">Wishlist</a></li>
+      <li><a href="#">Buyer Terms</a></li>
+      <li><a href="#">Maker Terms</a></li>
+      <li><a href="#">Privacy</a></li>
+      <li><a href="#">Contact Us</a></li>
+    </ul>
+
+  </div>
+
+  <!-- NEW COLUMN FOR SOCIALS -->
+  <div class="f-col socials-col">
+    <h4>Follow Us</h4>
+    <div class="socials">
+      <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+        <img src="../assets/img/icons/facebook.svg" alt="Facebook">
+      </a>
+      <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+        <img src="../assets/img/icons/instagram.svg" alt="Instagram">
+      </a>
+      <a href="https://twitter.com" target="_blank" aria-label="Twitter">
+        <img src="../assets/img/icons/twitter.svg" alt="Twitter">
+      </a>
+    </div>
+  </div>
+</footer>
+
+
+  <script src="../assets/js/register-extra.js?v=6" defer></script>
+
+</body>
+</html>

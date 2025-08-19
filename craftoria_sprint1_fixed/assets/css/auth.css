@@ -1,0 +1,11 @@
+.auth-card{max-width:520px;margin:48px auto;background:#fff;padding:32px;border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--border)}
+.auth-card h2{font-family:var(--font-head);margin:0 0 18px}
+.form-row{margin:12px 0}
+.input{width:100%;padding:12px;border:1px solid var(--border);border-radius:10px;background:#fff}
+.help{font-size:13px;color:var(--brand-muted)}
+.actions{margin-top:16px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.link{color:var(--brand-accent-strong);text-decoration:underline}
+fieldset{border:1px dashed var(--border);padding:10px 12px;border-radius:10px}
+.vendor-fields{background:var(--bg-soft);padding:12px;border-radius:10px;border:1px solid var(--border)}
+.grid-2{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+@media (max-width:700px){ .grid-2{ grid-template-columns:1fr; } }

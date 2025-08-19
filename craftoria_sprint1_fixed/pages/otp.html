@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Verify Email (OTP) | Craftoria</title>
+<link href="../assets/css/base.css" rel="stylesheet"/>
+<link href="../assets/css/auth.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="site-header">
+<a class="logo" href="./index.html"><img alt="Craftoria" src="../assets/img/logo.png"/></a>
+<nav class="main-nav">
+<a href="./index.html">Home</a>
+<a href="./about.html">About</a>
+<a href="#">Shop Handmade</a>
+<a href="#">For Makers</a>
+<a href="#">Blog</a>
+<a href="#">Contact</a>
+</nav>
+<div class="nav-actions">
+<a aria-label="Log in" href="./login.html">👤</a>
+<a aria-label="Wishlist" href="#">♡</a>
+<a aria-label="Cart" href="#">🛒</a>
+<button aria-label="Search" class="icon-btn">🔍</button>
+</div>
+</header>
+<main>
+<section class="auth-card">
+<h2>Verify your email</h2>
+<p class="help">We sent a 6-digit code to your email. Enter it below. Codes expire in 5 minutes.</p>
+<form id="otpForm" novalidate="">
+<div class="form-row">
+<label for="otpCode">One-time code *</label>
+<input autocomplete="one-time-code" class="input" id="otpCode" inputmode="numeric" maxlength="6" pattern="\\d{6}" placeholder="••••••" required=""/>
+</div>
+<div class="actions">
+<button class="btn btn--fill" id="verifyBtn" type="submit">Verify</button>
+<button class="link" id="resendBtn" type="button">Resend code</button>
+</div>
+</form>
+<p class="help" id="otpMsg" style="margin-top:10px;"></p>
+</section>
+</main>
+<footer class="site-footer">
+<div class="f-col f-brand"><img alt="Artisan Avenue" src="../assets/img/logo.png"/></div>
+<div class="f-col"><h4>Buy Handmade</h4><ul>
+<li><a href="#">Accessories</a></li><li><a href="#">Art &amp; Prints</a></li>
+<li><a href="#">Body &amp; Beauty</a></li><li><a href="#">Fashion</a></li>
+<li><a href="#">Home</a></li><li><a href="#">Jewellery</a></li>
+<li><a href="#">Kids</a></li><li><a href="#">Occasion</a></li>
+</ul></div>
+<div class="f-col"><h4>For the Makers</h4><ul>
+<li><a href="#">Sell Online With Us</a></li><li><a href="#">Workshop Space</a></li>
+<li><a href="#">Rent Shop Space</a></li><li><a href="#">Studio Hire</a></li>
+<li><a href="#">Creative Spaces</a></li><li><a href="#">Pop-Up Space</a></li>
+</ul></div>
+<div class="f-col"><h4>More Information</h4><ul>
+<li><a href="./about.html">About Us</a></li><li><a href="./login.html">My account</a></li>
+<li><a href="#">Wishlist</a></li><li><a href="#">Buyer Terms</a></li>
+<li><a href="#">Maker Terms</a></li><li><a href="#">Privacy</a></li>
+<li><a href="#">Contact Us</a></li>
+</ul></div>
+<div class="f-col socials-col">
+<h4>Follow Us</h4>
+<div class="socials">
+<a aria-label="Facebook" href="https://facebook.com" target="_blank">
+<img alt="Facebook" src="../assets/img/icons/facebook.svg"/>
+</a>
+<a aria-label="Instagram" href="https://instagram.com" target="_blank">
+<img alt="Instagram" src="../assets/img/icons/instagram.svg"/>
+</a>
+<a aria-label="Twitter" href="https://twitter.com" target="_blank">
+<img alt="Twitter" src="../assets/img/icons/twitter.svg"/>
+</a>
+</div>
+</div>
+</footer>
+<script defer="" src="../assets/js/auth/otp.js"></script>
+</body>
+</html>
